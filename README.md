@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá, sou João Luiz
+Betim/MG
+Tenho 15 anos, estudo 6 matérias no curso tecnico;
+Jogo videogame no tempo livre ou desenho para passar o tempo;
+Geralmente gosto de fazer os powerpoint's dos trabalhos e atividades;
+Gosto de assistir séries de comedia ou vídeos no Youtube.
 
-<!--
-**joaolbrasil3/joaolbrasil3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estou aprendendo: Lógica de programação;
+Fundamentos UI / UX;
+Inovação Social e Científica e Empreendedorismo;
+Segurança da Informação e Proteção de Dados;
+Arquitetura de Hardware e Software;
+Versionamento e Colaboração.
